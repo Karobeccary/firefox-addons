@@ -110,6 +110,11 @@
           "version": "1.3.1",
           "update_link": "https://github.com/Karobeccary/firefox-addons/releases/download/startpage-v1.3.1/startpage-1.3.1.xpi",
           "update_hash": "sha256:bc393841ae181dd2a26644fb7c34daf2e46555839a890c3f70c7ae2b311b9f20"
+        },
+        {
+          "version": "1.3.2",
+          "update_link": "https://github.com/Karobeccary/firefox-addons/releases/download/startpage-v1.3.2/startpage-1.3.2.xpi",
+          "update_hash": "sha256:cf34b15e087f464c7851ee653b22033a0974486cc8fd15689b1e6b071809c05b"
         }
       ]
     }
